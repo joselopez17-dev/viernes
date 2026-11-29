@@ -1,0 +1,2 @@
+# viernes
+asistente de IA
